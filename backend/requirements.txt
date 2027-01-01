@@ -1,9 +1,6 @@
-fastapi
-uvicorn[standard]
-sqlalchemy
-psycopg2-binary
-alembic
-python-jose[cryptography]
-passlib[bcrypt]
-python-multipart
-pydantic[email]
+fastapi==0.170.6
+uvicorn==0.58.0
+sqlalchemy==2.0.43
+psycopg2-binary==2.9.13
+alembic==1.20.1
+python-dotenv==1.1.0
